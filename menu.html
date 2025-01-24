@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Card</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f8f8;
+        }
+        header {
+            background-color: #ff6f61;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        .menu {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 20px;
+        }
+        .menu-item {
+            background-color: white;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            margin: 15px;
+            padding: 15px;
+            text-align: center;
+            width: 250px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .menu-item:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+        }
+        .menu-item img {
+            width: 100%;
+            border-radius: 8px;
+            margin-bottom: 10px;
+        }
+        .menu-item h3 {
+            margin: 10px 0;
+            color: #333;
+        }
+        .menu-item p {
+            color: #666;
+            margin: 10px 0;
+        }
+        .menu-item .price {
+            font-weight: bold;
+            color: #ff6f61;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Our Menu</h1>
+    </header>
+    <div class="menu">
+        <div class="menu-item">
+            <img src="img/roti.webp" alt="Dish 1">
+            <h3>Roti</h3>
+            <p>"Traditional whole wheat flatbread cooked in a clay oven to perfection, offering a soft yet crispy texture with a smoky flavor."</p>
+        </div>
+        <div class="menu-item">
+            <img src="img/butternaan.jpg" alt="Dish 2">
+            <h3>Butter naan</h3>
+            <p>"Soft and fluffy naan brushed with rich, creamy butter."</p>
+        </div>
+        <div class="menu-item">
+            <img src="img/kulcha.jpg" alt="Dish 3">
+            <h3>Kulcha</h3>
+            <p>"Soft, warm, and perfect with every bite, kulcha brings comfort to the soul."</p>
+        </div>
+        <div class="menu-item">
+            <img src="img/butterroti.jpg" alt="Dish 4">
+            <h3>Butter Roti</h3>
+            <p>"Golden, warm, and simply irresistible—nothing beats a buttered roti!"</p>
+        </div>
+        <div class="menu-item">
+            <img src="img/ckmasala.jpeg" alt="Dish 5">
+            <h3>Chicken Masala</h3>
+            <p>"Spicy, rich, and full of flavors, chicken masala gravy is the perfect blend of tender chicken and aromatic spices."</p>
+        </div>
+        <div class="menu-item">
+            <img src="img/butterck.jpeg" alt="Dish 6">
+            <h3>Butter Chicken</h3>
+            <p>"Rich and creamy tomato-based gravy with butter, cream, and a blend of aromatic spices"</p>
+        </div>
+        <div class="menu-item">
+            <img src="img/hydrabadck.jpeg" alt="Dish 7">
+            <h3>Hydrabad chicken masala</h3>
+            <p>"Hyderabad chicken masala is a spicy, aromatic dish made with chicken, yogurt, and rich spices, perfect with naan or rice."</p>
+        </div>
+        <div class="menu-item">
+            <img src="img/gunturck.jpeg" alt="Dish 8">
+            <h3>Guntur chicken masala</h3>
+            <p>"Guntur chicken is a spicy and flavorful dish from Andhra Pradesh, made with chicken, fiery red chilies."</p>
+        </div>
+        <div class="menu-item">
+            <img src="img/kadaick.jpeg" alt="Dish 9">
+            <h3>Kadai chicken masala</h3>
+            <p>"Kadai chicken is a spicy and aromatic North Indian dish cooked in a wok (kadai) with chicken."</p>
+        </div>
+        <div class="menu-item">
+            <img src="img/andichicken.jpeg" alt="Dish 10">
+            <h3>Andi chicken masala</h3>
+            <p>"Andhra chicken masala is a flavorful, spicy dish from Andhra Pradesh."</p>
+        </div>
+        <div class="menu-item">
+            <img src="img/chettinadck.jpeg" alt="Dish 11">
+            <h3>Chetinadu Chicken </h3>
+            <p>"Chettinad chicken is a spicy, aromatic curry from South India."</p>
+        </div>
+        <div class="menu-item">
+            <img src="img/gravy.jpeg" alt="Dish 12">
+            <h3>Panner Butter Masala</h3>
+            <p>"Paneer Butter Masala is a rich, creamy dish made with paneer (Indian cottage cheese)."</p>
+        </div>
+        <div class="menu-item">
+            <img src="img/mushroom.jpeg" alt="Dish 13">
+            <h3>Mushroom Masala</h3>
+            <p>"Mushroom masala is a flavorful dish made with mushrooms cooked in a spicy."</p>
+        </div>
+        <div class="menu-item">
+            <img src="img/dal.jpeg" alt="Dish 14">
+            <h3>Dal</h3>
+            <p>"Dal is a simple, hearty dish made from lentils cooked with spices like turmeric, cumin, and garlic"</p>
+        </div>
+        <div class="menu-item">
+            <img src="img/daltk.jpeg" alt="Dish 15">
+            <h3>Dal Thadka</h3>
+            <p>"Dal Tadka is a flavorful dish made with cooked lentils, seasoned with a tempering (tadka) of hot oil."</p>
+        </div>
+        <div class="menu-item">
+            <img src="img/vegmix.jpeg" alt="Dish 16">
+            <h3>Veg Mix</h3>
+            <p>"Veg mix is a mixed vegetable dish, typically made with a variety of seasonal vegetables cooked in a spicy."</p>
+        </div>
+        <div class="menu-item">
+            <img src="img/mutton masala.jpeg" alt="Dish 17">
+            <h3>Mutton Masala</h3>
+            <p>".Mutton masala is a spicy, flavorful curry made with tender mutton, cooked in a rich onion-tomato gravy with aromatic spices like garam masala, cumin, and coriander."</p>
+        </div>
+        <div class="menu-item">
+            <img src="img/eggkeema.jpg" alt="Dish 24">
+            <h3>Egg Keema</h3>
+            <p>"Egg keema is a spicy and flavorful dish made with boiled eggs that are crumbled or grated."</p>
+        </div>
+        <div class="menu-item">
+            <img src="img/kababck.jpeg" alt="Dish 18">
+            <h3>Kabab</h3>
+            <p>"Kabab: Grilled, spiced meat or veggies on skewers, smoky and flavorful."</p>
+        </div>
+        <div class="menu-item">
+            <img src="img/chillick.webp" alt="Dish 19">
+            <h3>Chilley Chicken</h3>
+            <p>"Chilli chicken: Spicy, tangy chicken stir-fried with chilies, garlic, and soy sauce."</p>
+        </div>
+        <div class="menu-item">
+            <img src="img/ckmanchurian.jpg" alt="Dish 20">
+            <h3>Chicken manchurian</h3>
+            <p>"Chicken Manchurian: Fried chicken in a tangy, spicy Indo-Chinese gravy."</p>
+        </div>
+        <div class="menu-item">
+            <img src="img/mongoli.jpeg" alt="Dish 21">
+            <h3>Mongoli</h3>
+            <p>"Mongolian chicken: Stir-fried chicken with soy sauce, garlic, and spring onions."</p>
+        </div>
+        <div class="menu-item">
+            <img src="img/anarchali.jpeg" alt="Dish 22">
+            <h3>Anarkali</h3>
+            <p>"Anarkali chicken: Creamy, mildly spiced chicken curry with a rich cashew and yogurt base."</p>
+        </div>
+        <div class="menu-item">
+            <img src="img/dragonck.jpeg" alt="Dish 23">
+            <h3>Dragon chicken</h3>
+            <p>"Dragon chicken: Spicy, crispy chicken stir-fried with chilies, garlic, and a sweet-spicy sauce.                "</p>
+        </div>
+        <div class="menu-item">
+            <img src="img/lemonchicken.webp" alt="Dish 24">
+            <h3>Lemon Chicken</h3>
+            <p>"Lemon chicken: Tangy chicken cooked with lemon juice, garlic, and light spices."</p>
+        </div>
+        <div class="menu-item">
+            <img src="img/peperck.jpg" alt="Dish 24">
+            <h3>peper chicken fry</h3>
+            <p>"Pepper chicken fry: Spicy, dry-fried chicken with black pepper, garlic, and aromatic spices.                "</p>
+        </div>
+        <div class="menu-item">
+            <img src="img/muttonsukka.jpeg" alt="Dish 24">
+            <h3>Mutton sukka</h3>
+            <p>"Mutton Sukka: A dry, spicy mutton dish cooked with roasted spices, garlic, and curry leaves."</p>
+        </div>
+        <div class="menu-item">
+            <img src="img/MuttonFry.jpg" alt="Dish 24">
+            <h3>Mutton fry</h3>
+            <p>"Mutton fry: Spicy, pan-fried mutton cooked with onions, tomatoes, and aromatic spices."</p>
+        </div>
+        <div class="menu-item">
+            <img src="img/chicken65.jpeg" alt="Dish 24">
+            <h3>Chicken 65</h3>
+            <p>"Chicken 65: Crispy, deep-fried chicken marinated in spices and yogurt, typically served as a snack or appetizer."</p>
+        </div>
+        <div class="menu-item">
+            <img src="img/panner65.jpg" alt="Dish 24">
+            <h3>Panner  65</h3>
+            <p>"Paneer 65: Crispy, deep-fried paneer cubes marinated in spices, yogurt, and herbs, served as a snack or appetizer."</p>
+        </div>
+        <div class="menu-item">
+            <img src="img/mushroom65.jpg" alt="Dish 24">
+            <h3>Mushroom 65</h3>
+            <p>"Mushroom 65: Crispy, deep-fried mushrooms marinated in spicy yogurt and served as a snack or appetizer."</p>
+        </div>
+        <div class="menu-item">
+            <img src="img/gobi65.jpeg" alt="Dish 24">
+            <h3>Gobi 65</h3>
+            <p>"Gobi 65: Crispy, deep-fried cauliflower florets marinated in a spicy, tangy batter, served as a snack or appetizer."</p>
+        </div>
+        <div class="menu-item">
+            <img src="img/mushroommanchurian.webp" alt="Dish 24">
+            <h3>Mushroom Manchurian</h3>
+            <p>"Mushroom Manchurian: Fried mushrooms in a tangy, spicy Indo-Chinese gravy with soy sauce, garlic, and spring onions."</p>
+        </div>
+        <div class="menu-item">
+            <img src="img/gobimanchurian.jpeg" alt="Dish 24">
+            <h3>Gobi Manchurian</h3>
+            <p>"Gobi Manchurian: Crispy fried cauliflower in a tangy, spicy Indo-Chinese sauce with soy sauce, garlic, and bell peppers."</p>
+        </div>
+        <div class="menu-item">
+            <img src="img/eggbhurji.jpg" alt="Dish 24">
+            <h3>Egg Bhurji</h3>
+            <p>"Egg Bhurji: Spicy scrambled eggs cooked with onions, tomatoes, and Indian spices."</p>
+        </div>
+        <div class="menu-item">
+            <img src="img/ckrice.jpg" alt="Dish 24">
+            <h3>Chicken rice</h3>
+            <p>"Chicken rice: A simple dish of cooked rice served with spiced, tender chicken, often in a light gravy."</p>
+        </div>
+        <div class="menu-item">
+            <img src="img/eggrice.jpg" alt="Dish 24">
+            <h3>Egg Rice</h3>
+            <p>"Egg rice: A flavorful rice dish with scrambled eggs, vegetables, and spices, often stir-fried together."</p>
+        </div>
+        <div class="menu-item">
+            <img src="img/dalrice.jpg" alt="Dish 24">
+            <h3>Dal Rice</h3>
+            <p>"Dal rice: A comforting dish of cooked rice served with lentil curry (dal), seasoned with spices."</p>
+        </div>
+        <div class="menu-item">
+            <img src="img/vegrice.webp" alt="Dish 24">
+            <h3>Veg rice</h3>
+            <p>"Veg rice: A rice dish cooked with mixed vegetables, spices, and herbs, often stir-fried or simmered."</p>
+        </div>
+        <div class="menu-item">
+            <img src="img/jeerarice.jpeg" alt="Dish 24">
+            <h3>Jeera rice</h3>
+            <p>"Jeera rice: Fragrant rice cooked with cumin seeds, lightly spiced for a simple, flavorful dish."</p>
+        </div>
+        <div class="menu-item">
+            <img src="img/schezwanrice.jpg" alt="Dish 24">
+            <h3>Schezwan rice</h3>
+            <p>"Schezwan rice: Spicy stir-fried rice with Schezwan sauce, mixed vegetables, and a bold, tangy flavor."</p>
+        </div>
+        <div class="menu-item">
+            <img src="img/mushroomrice.webp" alt="Dish 24">
+            <h3>Mushroom rice</h3>
+            <p>"Mushroom rice: Rice cooked with sautéed mushrooms, spices, and herbs for a savory, aromatic dish."</p>
+        </div>
+        <div class="menu-item">
+            <img src="img/panner rice.jpeg" alt="Dish 24">
+            <h3>Paneer rice</h3>
+            <p>"Paneer rice: Rice cooked with paneer cubes, spices, and herbs for a flavorful, vegetarian dish."</p>
+        </div>
+        <div class="menu-item">
+            <img src="img/masalarice.jpg" alt="Dish 24">
+            <h3>Masala rice</h3>
+            <p>"Masala rice: Spiced rice cooked with a mix of aromatic spices, vegetables, and herbs, offering a rich, flavorful taste."</p>
+        </div>
+        <div class="menu-item">
+            <img src="img/Gheerice.jpg" alt="Dish 24">
+            <h3>Ghee rice</h3>
+            <p>"Ghee rice: Fragrant rice cooked with ghee (clarified butter) and mild spices like cumin and cardamom."</p>
+        </div>
+        <div class="menu-item">
+            <img src="img/curdrice.webp" alt="Dish 24">
+            <h3>Curd rice</h3>
+            <p>"Curd rice: A cooling dish made with rice and yogurt, seasoned with mustard, curry leaves, and mild spices."</p>
+        </div>
+    </div>
+    <footer>
+        <p>&copy; 2025 V Gaardan Dhaba and Family Restaurant. All rights reserved.</p>
+    </footer>
+</body>
+</html>
