@@ -1,307 +1,496 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-IN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Menu Card</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: #f8f8f8;
-        }
-        header {
-            background-color: #ff6f61;
-            color: white;
-            padding: 20px;
-            text-align: center;
-        }
-        .menu {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            padding: 20px;
-        }
-        .menu-item {
-            background-color: white;
-            border: 1px solid #ddd;
-            border-radius: 8px;
-            margin: 15px;
-            padding: 15px;
-            text-align: center;
-            width: 250px;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-            transition: transform 0.2s, box-shadow 0.2s;
-        }
-        .menu-item:hover {
-            transform: scale(1.05);
-            box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
-        }
-        .menu-item img {
-            width: 100%;
-            border-radius: 8px;
-            margin-bottom: 10px;
-        }
-        .menu-item h3 {
-            margin: 10px 0;
-            color: #333;
-        }
-        .menu-item p {
-            color: #666;
-            margin: 10px 0;
-        }
-        .menu-item .price {
-            font-weight: bold;
-            color: #ff6f61;
-        }
-        footer {
-            background-color: #333;
-            color: white;
-            text-align: center;
-            padding: 10px;
-            margin-top: 20px;
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#160e09">
+  <link rel="icon" href="assets/lotus.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="site.js"></script>
+  <title>Our Menu | V Gaardan Dhaba &amp; Family Restaurant</title>
+  <meta name="description" content="Find vegetarian and non-vegetarian starters, curries, Indo-Chinese dishes, breads and rice at V Gaardan in Soolagiri.">
+  <script defer src="menu.js"></script>
 </head>
-<body>
-    <header>
-        <h1>Our Menu</h1>
-    </header>
-    <div class="menu">
-        <div class="menu-item">
-            <img src="img/roti.webp" alt="Dish 1">
-            <h3>Roti</h3>
-            <p>"Traditional whole wheat flatbread cooked in a clay oven to perfection, offering a soft yet crispy texture with a smoky flavor."</p>
-        </div>
-        <div class="menu-item">
-            <img src="img/butternaan.jpg" alt="Dish 2">
-            <h3>Butter naan</h3>
-            <p>"Soft and fluffy naan brushed with rich, creamy butter."</p>
-        </div>
-        <div class="menu-item">
-            <img src="img/kulcha.jpg" alt="Dish 3">
-            <h3>Kulcha</h3>
-            <p>"Soft, warm, and perfect with every bite, kulcha brings comfort to the soul."</p>
-        </div>
-        <div class="menu-item">
-            <img src="img/butterroti.jpg" alt="Dish 4">
-            <h3>Butter Roti</h3>
-            <p>"Golden, warm, and simply irresistible—nothing beats a buttered roti!"</p>
-        </div>
-        <div class="menu-item">
-            <img src="img/ckmasala.jpeg" alt="Dish 5">
-            <h3>Chicken Masala</h3>
-            <p>"Spicy, rich, and full of flavors, chicken masala gravy is the perfect blend of tender chicken and aromatic spices."</p>
-        </div>
-        <div class="menu-item">
-            <img src="img/butterck.jpeg" alt="Dish 6">
-            <h3>Butter Chicken</h3>
-            <p>"Rich and creamy tomato-based gravy with butter, cream, and a blend of aromatic spices"</p>
-        </div>
-        <div class="menu-item">
-            <img src="img/hydrabadck.jpeg" alt="Dish 7">
-            <h3>Hydrabad chicken masala</h3>
-            <p>"Hyderabad chicken masala is a spicy, aromatic dish made with chicken, yogurt, and rich spices, perfect with naan or rice."</p>
-        </div>
-        <div class="menu-item">
-            <img src="img/gunturck.jpeg" alt="Dish 8">
-            <h3>Guntur chicken masala</h3>
-            <p>"Guntur chicken is a spicy and flavorful dish from Andhra Pradesh, made with chicken, fiery red chilies."</p>
-        </div>
-        <div class="menu-item">
-            <img src="img/kadaick.jpeg" alt="Dish 9">
-            <h3>Kadai chicken masala</h3>
-            <p>"Kadai chicken is a spicy and aromatic North Indian dish cooked in a wok (kadai) with chicken."</p>
-        </div>
-        <div class="menu-item">
-            <img src="img/andichicken.jpeg" alt="Dish 10">
-            <h3>Andi chicken masala</h3>
-            <p>"Andhra chicken masala is a flavorful, spicy dish from Andhra Pradesh."</p>
-        </div>
-        <div class="menu-item">
-            <img src="img/chettinadck.jpeg" alt="Dish 11">
-            <h3>Chetinadu Chicken </h3>
-            <p>"Chettinad chicken is a spicy, aromatic curry from South India."</p>
-        </div>
-        <div class="menu-item">
-            <img src="img/gravy.jpeg" alt="Dish 12">
-            <h3>Panner Butter Masala</h3>
-            <p>"Paneer Butter Masala is a rich, creamy dish made with paneer (Indian cottage cheese)."</p>
-        </div>
-        <div class="menu-item">
-            <img src="img/mushroom.jpeg" alt="Dish 13">
-            <h3>Mushroom Masala</h3>
-            <p>"Mushroom masala is a flavorful dish made with mushrooms cooked in a spicy."</p>
-        </div>
-        <div class="menu-item">
-            <img src="img/dal.jpeg" alt="Dish 14">
-            <h3>Dal</h3>
-            <p>"Dal is a simple, hearty dish made from lentils cooked with spices like turmeric, cumin, and garlic"</p>
-        </div>
-        <div class="menu-item">
-            <img src="img/daltk.jpeg" alt="Dish 15">
-            <h3>Dal Thadka</h3>
-            <p>"Dal Tadka is a flavorful dish made with cooked lentils, seasoned with a tempering (tadka) of hot oil."</p>
-        </div>
-        <div class="menu-item">
-            <img src="img/vegmix.jpeg" alt="Dish 16">
-            <h3>Veg Mix</h3>
-            <p>"Veg mix is a mixed vegetable dish, typically made with a variety of seasonal vegetables cooked in a spicy."</p>
-        </div>
-        <div class="menu-item">
-            <img src="img/mutton masala.jpeg" alt="Dish 17">
-            <h3>Mutton Masala</h3>
-            <p>".Mutton masala is a spicy, flavorful curry made with tender mutton, cooked in a rich onion-tomato gravy with aromatic spices like garam masala, cumin, and coriander."</p>
-        </div>
-        <div class="menu-item">
-            <img src="img/eggkeema.jpg" alt="Dish 24">
-            <h3>Egg Keema</h3>
-            <p>"Egg keema is a spicy and flavorful dish made with boiled eggs that are crumbled or grated."</p>
-        </div>
-        <div class="menu-item">
-            <img src="img/kababck.jpeg" alt="Dish 18">
-            <h3>Kabab</h3>
-            <p>"Kabab: Grilled, spiced meat or veggies on skewers, smoky and flavorful."</p>
-        </div>
-        <div class="menu-item">
-            <img src="img/chillick.webp" alt="Dish 19">
-            <h3>Chilley Chicken</h3>
-            <p>"Chilli chicken: Spicy, tangy chicken stir-fried with chilies, garlic, and soy sauce."</p>
-        </div>
-        <div class="menu-item">
-            <img src="img/ckmanchurian.jpg" alt="Dish 20">
-            <h3>Chicken manchurian</h3>
-            <p>"Chicken Manchurian: Fried chicken in a tangy, spicy Indo-Chinese gravy."</p>
-        </div>
-        <div class="menu-item">
-            <img src="img/mongoli.jpeg" alt="Dish 21">
-            <h3>Mongoli</h3>
-            <p>"Mongolian chicken: Stir-fried chicken with soy sauce, garlic, and spring onions."</p>
-        </div>
-        <div class="menu-item">
-            <img src="img/anarchali.jpeg" alt="Dish 22">
-            <h3>Anarkali</h3>
-            <p>"Anarkali chicken: Creamy, mildly spiced chicken curry with a rich cashew and yogurt base."</p>
-        </div>
-        <div class="menu-item">
-            <img src="img/dragonck.jpeg" alt="Dish 23">
-            <h3>Dragon chicken</h3>
-            <p>"Dragon chicken: Spicy, crispy chicken stir-fried with chilies, garlic, and a sweet-spicy sauce.                "</p>
-        </div>
-        <div class="menu-item">
-            <img src="img/lemonchicken.webp" alt="Dish 24">
-            <h3>Lemon Chicken</h3>
-            <p>"Lemon chicken: Tangy chicken cooked with lemon juice, garlic, and light spices."</p>
-        </div>
-        <div class="menu-item">
-            <img src="img/peperck.jpg" alt="Dish 24">
-            <h3>peper chicken fry</h3>
-            <p>"Pepper chicken fry: Spicy, dry-fried chicken with black pepper, garlic, and aromatic spices.                "</p>
-        </div>
-        <div class="menu-item">
-            <img src="img/muttonsukka.jpeg" alt="Dish 24">
-            <h3>Mutton sukka</h3>
-            <p>"Mutton Sukka: A dry, spicy mutton dish cooked with roasted spices, garlic, and curry leaves."</p>
-        </div>
-        <div class="menu-item">
-            <img src="img/MuttonFry.jpg" alt="Dish 24">
-            <h3>Mutton fry</h3>
-            <p>"Mutton fry: Spicy, pan-fried mutton cooked with onions, tomatoes, and aromatic spices."</p>
-        </div>
-        <div class="menu-item">
-            <img src="img/chicken65.jpeg" alt="Dish 24">
-            <h3>Chicken 65</h3>
-            <p>"Chicken 65: Crispy, deep-fried chicken marinated in spices and yogurt, typically served as a snack or appetizer."</p>
-        </div>
-        <div class="menu-item">
-            <img src="img/panner65.jpg" alt="Dish 24">
-            <h3>Panner  65</h3>
-            <p>"Paneer 65: Crispy, deep-fried paneer cubes marinated in spices, yogurt, and herbs, served as a snack or appetizer."</p>
-        </div>
-        <div class="menu-item">
-            <img src="img/mushroom65.jpg" alt="Dish 24">
-            <h3>Mushroom 65</h3>
-            <p>"Mushroom 65: Crispy, deep-fried mushrooms marinated in spicy yogurt and served as a snack or appetizer."</p>
-        </div>
-        <div class="menu-item">
-            <img src="img/gobi65.jpeg" alt="Dish 24">
-            <h3>Gobi 65</h3>
-            <p>"Gobi 65: Crispy, deep-fried cauliflower florets marinated in a spicy, tangy batter, served as a snack or appetizer."</p>
-        </div>
-        <div class="menu-item">
-            <img src="img/mushroommanchurian.webp" alt="Dish 24">
-            <h3>Mushroom Manchurian</h3>
-            <p>"Mushroom Manchurian: Fried mushrooms in a tangy, spicy Indo-Chinese gravy with soy sauce, garlic, and spring onions."</p>
-        </div>
-        <div class="menu-item">
-            <img src="img/gobimanchurian.jpeg" alt="Dish 24">
-            <h3>Gobi Manchurian</h3>
-            <p>"Gobi Manchurian: Crispy fried cauliflower in a tangy, spicy Indo-Chinese sauce with soy sauce, garlic, and bell peppers."</p>
-        </div>
-        <div class="menu-item">
-            <img src="img/eggbhurji.jpg" alt="Dish 24">
-            <h3>Egg Bhurji</h3>
-            <p>"Egg Bhurji: Spicy scrambled eggs cooked with onions, tomatoes, and Indian spices."</p>
-        </div>
-        <div class="menu-item">
-            <img src="img/ckrice.jpg" alt="Dish 24">
-            <h3>Chicken rice</h3>
-            <p>"Chicken rice: A simple dish of cooked rice served with spiced, tender chicken, often in a light gravy."</p>
-        </div>
-        <div class="menu-item">
-            <img src="img/eggrice.jpg" alt="Dish 24">
-            <h3>Egg Rice</h3>
-            <p>"Egg rice: A flavorful rice dish with scrambled eggs, vegetables, and spices, often stir-fried together."</p>
-        </div>
-        <div class="menu-item">
-            <img src="img/dalrice.jpg" alt="Dish 24">
-            <h3>Dal Rice</h3>
-            <p>"Dal rice: A comforting dish of cooked rice served with lentil curry (dal), seasoned with spices."</p>
-        </div>
-        <div class="menu-item">
-            <img src="img/vegrice.webp" alt="Dish 24">
-            <h3>Veg rice</h3>
-            <p>"Veg rice: A rice dish cooked with mixed vegetables, spices, and herbs, often stir-fried or simmered."</p>
-        </div>
-        <div class="menu-item">
-            <img src="img/jeerarice.jpeg" alt="Dish 24">
-            <h3>Jeera rice</h3>
-            <p>"Jeera rice: Fragrant rice cooked with cumin seeds, lightly spiced for a simple, flavorful dish."</p>
-        </div>
-        <div class="menu-item">
-            <img src="img/schezwanrice.jpg" alt="Dish 24">
-            <h3>Schezwan rice</h3>
-            <p>"Schezwan rice: Spicy stir-fried rice with Schezwan sauce, mixed vegetables, and a bold, tangy flavor."</p>
-        </div>
-        <div class="menu-item">
-            <img src="img/mushroomrice.webp" alt="Dish 24">
-            <h3>Mushroom rice</h3>
-            <p>"Mushroom rice: Rice cooked with sautéed mushrooms, spices, and herbs for a savory, aromatic dish."</p>
-        </div>
-        <div class="menu-item">
-            <img src="img/panner rice.jpeg" alt="Dish 24">
-            <h3>Paneer rice</h3>
-            <p>"Paneer rice: Rice cooked with paneer cubes, spices, and herbs for a flavorful, vegetarian dish."</p>
-        </div>
-        <div class="menu-item">
-            <img src="img/masalarice.jpg" alt="Dish 24">
-            <h3>Masala rice</h3>
-            <p>"Masala rice: Spiced rice cooked with a mix of aromatic spices, vegetables, and herbs, offering a rich, flavorful taste."</p>
-        </div>
-        <div class="menu-item">
-            <img src="img/Gheerice.jpg" alt="Dish 24">
-            <h3>Ghee rice</h3>
-            <p>"Ghee rice: Fragrant rice cooked with ghee (clarified butter) and mild spices like cumin and cardamom."</p>
-        </div>
-        <div class="menu-item">
-            <img src="img/curdrice.webp" alt="Dish 24">
-            <h3>Curd rice</h3>
-            <p>"Curd rice: A cooling dish made with rice and yogurt, seasoned with mustard, curry leaves, and mild spices."</p>
-        </div>
+<body id="home" class="menu-page">
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="header">
+    <div class="wrap bar">
+    <a class="brand" href="index.html">
+      <img src="assets/lotus.svg" width="56" height="52" alt="">
+      <span>V Gaardan<small>Dhaba &amp; Family Restaurant</small></span>
+    </a>
+    <nav id="navigation" aria-label="Main">
+      <a href="index.html#home">Home</a>
+      <a href="menu.html" aria-current="page">Our Menu</a>
+      <a href="index.html#about">About Us</a>
+      <a href="index.html#visit">Visit Us</a>
+    </nav>
+    <a class="btn call" href="tel:+919751367220"><svg class="icon phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.6 3H4.8A1.8 1.8 0 0 0 3 5c.7 8.5 7.5 15.3 16 16a1.8 1.8 0 0 0 2-1.8v-2.8a1.8 1.8 0 0 0-1.5-1.8l-3.3-.8a1.8 1.8 0 0 0-1.7.5l-1.4 1.4a15.5 15.5 0 0 1-4.8-4.8l1.4-1.4a1.8 1.8 0 0 0 .5-1.7l-.8-3.3A1.8 1.8 0 0 0 7.6 3Z"/></svg> Call Us</a>
+    <button class="toggle" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation"><svg class="icon menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6h20M2 12h20M2 18h20"/></svg><svg class="icon close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
     </div>
-    <footer>
-        <p>&copy; 2025 V Gaardan Dhaba and Family Restaurant. All rights reserved.</p>
-    </footer>
+  </header>
+  <main id="main">
+    <div class="menu-title">
+      <div class="wrap">
+        <p class="kicker"><span class="ornament"></span>V Gaardan</p>
+        <h1>Our <em>Menu</em></h1>
+      </div>
+    </div>
+    <div class="wrap catalogue">
+      <div class="filters" hidden>
+        <label class="search"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" aria-label="Search dishes" placeholder="Search dishes…" autocomplete="off"></label>
+        <div class="categories" role="group" aria-label="Dish category">
+          <button aria-pressed="true">All</button>
+          <button aria-pressed="false">Starters</button>
+          <button aria-pressed="false">Curries</button>
+          <button aria-pressed="false">Indo-Chinese</button>
+          <button aria-pressed="false">Breads</button>
+          <button aria-pressed="false">Rice</button>
+        </div>
+        <label class="diet"><select aria-label="Dietary preference"><option value="">All diets</option><option value="veg">Vegetarian</option><option value="non-veg">Non-vegetarian</option></select><svg class="icon down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label>
+      </div>
+      <div class="summary" hidden>
+        <span role="status"></span>
+        <button class="reset" hidden>Clear filters</button>
+      </div>
+      <p class="empty" hidden>Try a different dish or clear your filters to see the full menu.</p>
+      <section class="course">
+        <h2>Starters</h2>
+        <div class="dishes">
+          <article class="non-veg">
+            <img src="img/chicken65.jpeg" width="108" height="108" loading="lazy" alt="">
+            <div>
+              <h3>Chicken 65</h3>
+              <p>Crisp fried chicken marinated in yoghurt and spices.</p>
+              <small>Non-vegetarian</small>
+            </div>
+          </article>
+          <article class="veg">
+            <img src="img/gobi65.jpeg" width="108" height="108" loading="lazy" alt="">
+            <div>
+              <h3>Gobi 65</h3>
+              <p>Cauliflower florets in a crisp, tangy spiced batter.</p>
+              <small>Vegetarian</small>
+            </div>
+          </article>
+          <article class="non-veg">
+            <img src="img/kababck.jpeg" width="108" height="108" loading="lazy" alt="">
+            <div>
+              <h3>Chicken Kebab</h3>
+              <p>Skewers of spiced chicken grilled until smoky.</p>
+              <small>Non-vegetarian</small>
+            </div>
+          </article>
+          <article class="veg">
+            <img src="assets/menu/panner65.webp" width="108" height="108" loading="lazy" alt="">
+            <div>
+              <h3>Paneer 65</h3>
+              <p>Fried paneer cubes with a spiced yoghurt and herb coating.</p>
+              <small>Vegetarian</small>
+            </div>
+          </article>
+          <article class="veg">
+            <img src="assets/menu/mushroom65.webp" width="108" height="108" loading="lazy" alt="">
+            <div>
+              <h3>Mushroom 65</h3>
+              <p>Bite-sized mushrooms marinated in spiced yoghurt and fried.</p>
+              <small>Vegetarian</small>
+            </div>
+          </article>
+          <article class="non-veg">
+            <img src="assets/menu/peperck.webp" width="108" height="108" loading="lazy" alt="">
+            <div>
+              <h3>Pepper Chicken Fry</h3>
+              <p>Dry-fried chicken with black pepper and garlic.</p>
+              <small>Non-vegetarian</small>
+            </div>
+          </article>
+          <article class="non-veg">
+            <img src="img/muttonsukka.jpeg" width="108" height="108" loading="lazy" alt="">
+            <div>
+              <h3>Mutton Sukka</h3>
+              <p>Dry-roasted mutton with garlic, curry leaves and spices.</p>
+              <small>Non-vegetarian</small>
+            </div>
+          </article>
+          <article class="non-veg">
+            <img src="assets/menu/muttonfry.webp" width="108" height="108" loading="lazy" alt="">
+            <div>
+              <h3>Mutton Fry</h3>
+              <p>Pan-fried mutton with onions, tomatoes and warming spices.</p>
+              <small>Non-vegetarian</small>
+            </div>
+          </article>
+          <article class="non-veg">
+            <img src="assets/menu/lemonchicken.webp" width="108" height="108" loading="lazy" alt="">
+            <div>
+              <h3>Lemon Chicken</h3>
+              <p>Chicken with lemon juice, garlic and a light touch of spice.</p>
+              <small>Non-vegetarian</small>
+            </div>
+          </article>
+          <article class="non-veg">
+            <img src="assets/menu/eggbhurji.webp" width="108" height="108" loading="lazy" alt="">
+            <div>
+              <h3>Egg Bhurji</h3>
+              <p>Eggs scrambled with onion, tomato and Indian spices.</p>
+              <small>Non-vegetarian</small>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="course">
+        <h2>Curries</h2>
+        <div class="dishes">
+          <article class="non-veg">
+            <img src="img/butterck.jpeg" width="108" height="108" loading="lazy" alt="">
+            <div>
+              <h3>Butter Chicken</h3>
+              <p>Tender chicken in a smooth tomato gravy finished with butter and cream.</p>
+              <small>Non-vegetarian</small>
+            </div>
+          </article>
+          <article class="veg">
+            <img src="assets/menu/gravy.webp" width="108" height="108" loading="lazy" alt="">
+            <div>
+              <h3>Paneer Butter Masala</h3>
+              <p>Cubes of paneer in a rich, buttery tomato gravy.</p>
+              <small>Vegetarian</small>
+            </div>
+          </article>
+          <article class="non-veg">
+            <img src="img/chettinadck.jpeg" width="108" height="108" loading="lazy" alt="">
+            <div>
+              <h3>Chettinad Chicken</h3>
+              <p>A bold South Indian chicken curry with aromatic Chettinad spices.</p>
+              <small>Non-vegetarian</small>
+            </div>
+          </article>
+          <article class="veg">
+            <img src="img/daltk.jpeg" width="108" height="108" loading="lazy" alt="">
+            <div>
+              <h3>Dal Tadka</h3>
+              <p>Yellow lentils finished with a sizzling tempering of spices.</p>
+              <small>Vegetarian</small>
+            </div>
+          </article>
+          <article class="non-veg">
+            <img src="img/ckmasala.jpeg" width="108" height="108" loading="lazy" alt="">
+            <div>
+              <h3>Chicken Masala</h3>
+              <p>Chicken simmered in a thick, aromatic masala gravy.</p>
+              <small>Non-vegetarian</small>
+            </div>
+          </article>
+          <article class="non-veg">
+            <img src="img/hydrabadck.jpeg" width="108" height="108" loading="lazy" alt="">
+            <div>
+              <h3>Hyderabadi Chicken Masala</h3>
+              <p>A fragrant chicken curry made with yoghurt and spices.</p>
+              <small>Non-vegetarian</small>
+            </div>
+          </article>
+          <article class="non-veg">
+            <img src="img/gunturck.jpeg" width="108" height="108" loading="lazy" alt="">
+            <div>
+              <h3>Guntur Chicken Masala</h3>
+              <p>Andhra-style chicken with the heat of red chillies.</p>
+              <small>Non-vegetarian</small>
+            </div>
+          </article>
+          <article class="non-veg">
+            <img src="img/kadaick.jpeg" width="108" height="108" loading="lazy" alt="">
+            <div>
+              <h3>Kadai Chicken Masala</h3>
+              <p>Chicken cooked with a robust spice mix in a traditional kadai.</p>
+              <small>Non-vegetarian</small>
+            </div>
+          </article>
+          <article class="non-veg">
+            <img src="img/andichicken.jpeg" width="108" height="108" loading="lazy" alt="">
+            <div>
+              <h3>Andhra Chicken Masala</h3>
+              <p>A lively, hot chicken curry in the Andhra style.</p>
+              <small>Non-vegetarian</small>
+            </div>
+          </article>
+          <article class="non-veg">
+            <img src="img/anarchali.jpeg" width="108" height="108" loading="lazy" alt="">
+            <div>
+              <h3>Anarkali Chicken</h3>
+              <p>Mild chicken curry with a creamy cashew and yoghurt base.</p>
+              <small>Non-vegetarian</small>
+            </div>
+          </article>
+          <article class="veg">
+            <img src="img/mushroom.jpeg" width="108" height="108" loading="lazy" alt="">
+            <div>
+              <h3>Mushroom Masala</h3>
+              <p>Mushrooms simmered in a spicy masala gravy.</p>
+              <small>Vegetarian</small>
+            </div>
+          </article>
+          <article class="veg">
+            <img src="img/dal.jpeg" width="108" height="108" loading="lazy" alt="">
+            <div>
+              <h3>Dal</h3>
+              <p>Lentils cooked with turmeric, cumin and garlic.</p>
+              <small>Vegetarian</small>
+            </div>
+          </article>
+          <article class="veg">
+            <img src="img/vegmix.jpeg" width="108" height="108" loading="lazy" alt="">
+            <div>
+              <h3>Mixed Vegetables</h3>
+              <p>A mix of vegetables cooked in a spiced gravy.</p>
+              <small>Vegetarian</small>
+            </div>
+          </article>
+          <article class="non-veg">
+            <img src="img/mutton%20masala.jpeg" width="108" height="108" loading="lazy" alt="">
+            <div>
+              <h3>Mutton Masala</h3>
+              <p>Mutton in onion and tomato gravy with cumin and coriander.</p>
+              <small>Non-vegetarian</small>
+            </div>
+          </article>
+          <article class="non-veg">
+            <img src="assets/menu/eggkeema.webp" width="108" height="108" loading="lazy" alt="">
+            <div>
+              <h3>Egg Keema</h3>
+              <p>Finely crumbled boiled eggs cooked with masala.</p>
+              <small>Non-vegetarian</small>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="course">
+        <h2>Indo-Chinese</h2>
+        <div class="dishes">
+          <article class="non-veg">
+            <img src="assets/menu/chillick.webp" width="108" height="108" loading="lazy" alt="">
+            <div>
+              <h3>Chilli Chicken</h3>
+              <p>Chicken tossed with chillies, garlic and soy sauce.</p>
+              <small>Non-vegetarian</small>
+            </div>
+          </article>
+          <article class="veg">
+            <img src="img/gobimanchurian.jpeg" width="108" height="108" loading="lazy" alt="">
+            <div>
+              <h3>Gobi Manchurian</h3>
+              <p>Crisp cauliflower tossed in a tangy garlic and soy sauce.</p>
+              <small>Vegetarian</small>
+            </div>
+          </article>
+          <article class="non-veg">
+            <img src="assets/menu/ckmanchurian.webp" width="108" height="108" loading="lazy" alt="">
+            <div>
+              <h3>Chicken Manchurian</h3>
+              <p>Fried chicken in a spicy, tangy Indo-Chinese gravy.</p>
+              <small>Non-vegetarian</small>
+            </div>
+          </article>
+          <article class="non-veg">
+            <img src="img/mongoli.jpeg" width="108" height="108" loading="lazy" alt="">
+            <div>
+              <h3>Mongolian Chicken</h3>
+              <p>Chicken stir-fried with soy sauce, garlic and spring onions.</p>
+              <small>Non-vegetarian</small>
+            </div>
+          </article>
+          <article class="non-veg">
+            <img src="img/dragonck.jpeg" width="108" height="108" loading="lazy" alt="">
+            <div>
+              <h3>Dragon Chicken</h3>
+              <p>Crisp chicken strips in a sweet and spicy garlic chilli sauce.</p>
+              <small>Non-vegetarian</small>
+            </div>
+          </article>
+          <article class="veg">
+            <img src="assets/menu/mushroommanchurian.webp" width="108" height="108" loading="lazy" alt="">
+            <div>
+              <h3>Mushroom Manchurian</h3>
+              <p>Fried mushrooms with garlic, soy sauce and spring onions.</p>
+              <small>Vegetarian</small>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="course">
+        <h2>Breads</h2>
+        <div class="dishes">
+          <article class="veg">
+            <img src="assets/menu/roti.webp" width="108" height="108" loading="lazy" alt="">
+            <div>
+              <h3>Roti</h3>
+              <p>Whole wheat flatbread baked in a clay oven.</p>
+              <small>Vegetarian</small>
+            </div>
+          </article>
+          <article class="veg">
+            <img src="assets/menu/butternaan.webp" width="108" height="108" loading="lazy" alt="">
+            <div>
+              <h3>Butter Naan</h3>
+              <p>Soft, blistered naan brushed with melted butter.</p>
+              <small>Vegetarian</small>
+            </div>
+          </article>
+          <article class="veg">
+            <img src="assets/menu/kulcha.webp" width="108" height="108" loading="lazy" alt="">
+            <div>
+              <h3>Kulcha</h3>
+              <p>A soft, lightly browned leavened flatbread.</p>
+              <small>Vegetarian</small>
+            </div>
+          </article>
+          <article class="veg">
+            <img src="assets/menu/butterroti.webp" width="108" height="108" loading="lazy" alt="">
+            <div>
+              <h3>Butter Roti</h3>
+              <p>Warm whole wheat roti finished with butter.</p>
+              <small>Vegetarian</small>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="course">
+        <h2>Rice</h2>
+        <div class="dishes">
+          <article class="non-veg">
+            <img src="assets/menu/ckrice.webp" width="108" height="108" loading="lazy" alt="">
+            <div>
+              <h3>Chicken Rice</h3>
+              <p>Rice with tender pieces of spiced chicken.</p>
+              <small>Non-vegetarian</small>
+            </div>
+          </article>
+          <article class="non-veg">
+            <img src="assets/menu/eggrice.webp" width="108" height="108" loading="lazy" alt="">
+            <div>
+              <h3>Egg Rice</h3>
+              <p>Rice tossed with scrambled egg, vegetables and spices.</p>
+              <small>Non-vegetarian</small>
+            </div>
+          </article>
+          <article class="veg">
+            <img src="assets/menu/dalrice.webp" width="108" height="108" loading="lazy" alt="">
+            <div>
+              <h3>Dal Rice</h3>
+              <p>Steamed rice served with seasoned lentils.</p>
+              <small>Vegetarian</small>
+            </div>
+          </article>
+          <article class="veg">
+            <img src="assets/menu/vegrice.webp" width="108" height="108" loading="lazy" alt="">
+            <div>
+              <h3>Vegetable Rice</h3>
+              <p>Rice cooked with mixed vegetables and herbs.</p>
+              <small>Vegetarian</small>
+            </div>
+          </article>
+          <article class="veg">
+            <img src="assets/menu/jeerarice.webp" width="108" height="108" loading="lazy" alt="">
+            <div>
+              <h3>Jeera Rice</h3>
+              <p>Fragrant rice seasoned with cumin seeds.</p>
+              <small>Vegetarian</small>
+            </div>
+          </article>
+          <article class="veg">
+            <img src="assets/menu/schezwanrice.webp" width="108" height="108" loading="lazy" alt="">
+            <div>
+              <h3>Schezwan Rice</h3>
+              <p>Rice stir-fried with vegetables and spicy Schezwan sauce.</p>
+              <small>Vegetarian</small>
+            </div>
+          </article>
+          <article class="veg">
+            <img src="assets/menu/mushroomrice.webp" width="108" height="108" loading="lazy" alt="">
+            <div>
+              <h3>Mushroom Rice</h3>
+              <p>Rice with sautéed mushrooms and aromatic spices.</p>
+              <small>Vegetarian</small>
+            </div>
+          </article>
+          <article class="veg">
+            <img src="img/panner%20rice.jpeg" width="108" height="108" loading="lazy" alt="">
+            <div>
+              <h3>Paneer Rice</h3>
+              <p>Rice tossed with paneer, vegetables and spices.</p>
+              <small>Vegetarian</small>
+            </div>
+          </article>
+          <article class="veg">
+            <img src="assets/menu/masalarice.webp" width="108" height="108" loading="lazy" alt="">
+            <div>
+              <h3>Masala Rice</h3>
+              <p>Spiced rice with mixed vegetables.</p>
+              <small>Vegetarian</small>
+            </div>
+          </article>
+          <article class="veg">
+            <img src="assets/menu/gheerice.webp" width="108" height="108" loading="lazy" alt="">
+            <div>
+              <h3>Ghee Rice</h3>
+              <p>Rice cooked in ghee with cardamom and cumin.</p>
+              <small>Vegetarian</small>
+            </div>
+          </article>
+          <article class="veg">
+            <img src="assets/menu/curdrice.webp" width="108" height="108" loading="lazy" alt="">
+            <div>
+              <h3>Curd Rice</h3>
+              <p>Cooling yoghurt rice tempered with mustard seeds and curry leaves.</p>
+              <small>Vegetarian</small>
+            </div>
+          </article>
+        </div>
+      </section>
+      <p class="menu-note">For prices and availability, <a href="tel:+919751367220" class="call">call the restaurant</a>.</p>
+    </div>
+    <button class="saved-trigger btn" hidden>
+      <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12 21 3.8 13C-2 7 5 0 10 4.5L12 6.5l2-2C19 0 26 7 20.2 13Z"/>
+      </svg>
+      Saved dishes <span>0</span>
+    </button>
+    <template id="save-button">
+      <button class="save" aria-pressed="false">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.7" aria-hidden="true">
+          <path d="M12 21 3.8 13C-2 7 5 0 10 4.5L12 6.5l2-2C19 0 26 7 20.2 13Z"/>
+        </svg>
+      </button>
+    </template>
+  </main>
+  <dialog id="saved" aria-labelledby="saved-title">
+    <button class="close-dialog" aria-label="Close">×</button>
+    <h2 id="saved-title">Saved dishes</h2>
+    <p>Show this list to our team when you’re ready to order.</p>
+    <ul></ul>
+    <button class="btn primary copy-list">Copy list</button>
+    <p role="status"></p>
+  </dialog>
+  <footer>
+    <div class="wrap">
+      <a class="brand" href="index.html">
+      <img src="assets/lotus.svg" width="56" height="52" alt="">
+      <span>V Gaardan<small>Dhaba &amp; Family Restaurant</small></span>
+    </a>
+      <p>© <span class="year">2026</span> V Gaardan Dhaba &amp; Family Restaurant</p>
+      <a class="circle" href="#home" aria-label="Back to top"><svg class="icon up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
+    </div>
+  </footer>
+
+  <dialog id="call" aria-labelledby="call-title">
+    <button class="close-dialog" aria-label="Close"><svg class="icon close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+    <img src="assets/lotus.svg" alt="" width="62" height="56">
+    <h2 id="call-title">Call V Gaardan</h2>
+    <p>For table enquiries, opening hours or directions, call us in Soolagiri.</p>
+    <div class="numbers">
+          <a href="tel:+919751367220"><svg class="icon phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.6 3H4.8A1.8 1.8 0 0 0 3 5c.7 8.5 7.5 15.3 16 16a1.8 1.8 0 0 0 2-1.8v-2.8a1.8 1.8 0 0 0-1.5-1.8l-3.3-.8a1.8 1.8 0 0 0-1.7.5l-1.4 1.4a15.5 15.5 0 0 1-4.8-4.8l1.4-1.4a1.8 1.8 0 0 0 .5-1.7l-.8-3.3A1.8 1.8 0 0 0 7.6 3Z"/></svg> +91 97513 67220</a>
+          <a href="tel:+917904412565"><svg class="icon phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.6 3H4.8A1.8 1.8 0 0 0 3 5c.7 8.5 7.5 15.3 16 16a1.8 1.8 0 0 0 2-1.8v-2.8a1.8 1.8 0 0 0-1.5-1.8l-3.3-.8a1.8 1.8 0 0 0-1.7.5l-1.4 1.4a15.5 15.5 0 0 1-4.8-4.8l1.4-1.4a1.8 1.8 0 0 0 .5-1.7l-.8-3.3A1.8 1.8 0 0 0 7.6 3Z"/></svg> +91 79044 12565</a>
+    </div>
+  </dialog>
 </body>
 </html>
